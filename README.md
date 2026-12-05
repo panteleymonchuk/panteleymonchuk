@@ -22,44 +22,37 @@ Behind that: 10 years of building web products end-to-end. I start from the busi
 
 ---
 
-### 🛠 What I can do
+### 💡 How I can be useful
 
-**Agentic systems & AI-assisted engineering**
-- Agents that do the routine work while people make the decisions: commit analysis, PR review, error triage
-- Claude Code, Codex, Cursor, Copilot; subagents, skills, hooks, MCP (GitHub, Sentry), spec-driven development
-- Evals to keep agent output honest, and draft-only comments so the final call stays with a human
+**You have an idea or an early product**
+I'll take it from idea to a working product that can take payments: decide what to build first and what to cut, build the backend and the frontend, connect billing and ship. Four to eight weeks is my usual pace for an MVP. I explain every technical choice in terms of cost, risk and time, so you stay in control of the business side.
 
-**Backend**
-- Node.js / TypeScript (NestJS, Express), Go, Python (Django REST)
-- REST, GraphQL, WebSockets, event-driven architecture, microservices, RabbitMQ, Kafka
-- PostgreSQL, Redis, Prisma / TypeORM / Drizzle, schema design and zero-downtime migrations
-- Stripe billing, webhooks, retries, idempotency, background jobs
-- Auth: OAuth, JWT, SSO, Keycloak
+**Your product is slow, fragile or hard to change**
+I find where it hurts, fix the cause rather than the symptom, and move live data to a better structure without stopping your business.
 
-**Frontend**
-- React, Next.js, React Native, Redux / Zustand / TanStack Query
-- Design systems and UI kits (Storybook), microfrontends, Core Web Vitals
-- WebGL / Three.js: real-time 3D visualisation of thousands of nodes at 30–40 FPS
+**You want to do more with fewer people**
+I design agentic setups: AI agents that handle the routine work (reviewing code, analysing changes, sorting out errors, drafting first versions), with checks around them and a human making the final call. On my last team this made a review of ~300 upstream changes ~4x faster and raised the team's output by ~20%. My goal is to build the same for your team, so a small group ships what used to take a much larger one.
 
-**Cloud & DevOps**
-- AWS (S3, EC2, Lambda, RDS, SQS), Docker, Terraform, GitHub Actions, Turborepo
-- Kubernetes (working knowledge)
+**You're growing a team**
+I hire, onboard, set the standards for code review and delivery, and talk directly to founders and clients, so engineering and the business move in the same direction.
 
-**Quality & observability**
-- Jest, Cypress, Playwright
-- Sentry, Prometheus, Grafana
+---
 
-**Leadership**
-- Tech lead on teams of 4–6 engineers, hiring, onboarding, code review standards
-- Primary technical contact for clients in the USA, Europe and Israel
-- Founder-level partner: I help turn a business problem into a shippable product, owning technical decisions and product trade-offs
+### 🧰 What I work with
 
-**Domains:** web3, fintech, healthtech, legaltech, SaaS, e-commerce, education
+- **Languages:** TypeScript, JavaScript, Go, Python
+- **Backend:** Node.js, NestJS, Express, Django REST, GraphQL, RabbitMQ, Kafka
+- **Data:** PostgreSQL, Redis, Prisma, TypeORM, Drizzle
+- **Frontend:** React, Next.js, React Native, WebGL / Three.js
+- **Cloud & delivery:** AWS (S3, EC2, Lambda, RDS, SQS), Terraform, Docker, GitHub Actions, Kubernetes (basics)
+- **Quality & monitoring:** Jest, Cypress, Playwright, Sentry, Prometheus, Grafana
+- **AI tooling:** Claude Code, Codex, Cursor, MCP, spec-driven development, integrating AI tools into product that exists
+- **Domains:** web3, fintech, healthtech, legaltech, SaaS, e-commerce, education
 
 ---
 
 ### 📍 Contact
 
-- remote, EET/EEST
+- Based in Ukraine 🇺🇦 · remote, EET/EEST
 - **LinkedIn:** [linkedin.com/in/panteleymonchuk](https://linkedin.com/in/panteleymonchuk)
 - **Email:** panteleymonchuk@gmail.com
