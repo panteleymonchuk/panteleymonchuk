@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yevhenii Panteleimonchuk
 
-## Senior Software Engineer · TypeScript / Node.js / PostgreSQL / AWS / React
+## Senior Software Engineer · TypeScript / Node.js / PostgreSQL / AWS
 
 I build agentic systems that let engineering teams deliver code several times faster, and I keep a human in charge of every decision.
 
@@ -25,13 +25,16 @@ Behind that: 10 years of building web products end-to-end. I start from the busi
 ### 💡 How I can be useful
 
 **You have an idea or an early product**
-I'll take it from idea to a working product that can take payments: decide what to build first and what to cut, build the backend and the frontend, connect billing and ship. Four to eight weeks is my usual pace for an MVP. I explain every technical choice in terms of cost, risk and time, so you stay in control of the business side.
+I'll take it from idea to a working product that can take payments: decide what to build first and what to cut, build the backend and the frontend, connect billing and ship. I explain every technical choice in terms of cost, risk and time, so you stay in control of the business side.
 
-**Your product is slow, fragile or hard to change**
+**You have product but it looks chaotic and buggy**
 I find where it hurts, fix the cause rather than the symptom, and move live data to a better structure without stopping your business.
 
+**You have product but want to grow it**
+I get it ready for more users and more features. I set up metrics and error tracking so decisions rest on real data, remove the bottlenecks that appear as load grows, and build new features on a base that doesn't slow down every next release.
+
 **You want to do more with fewer people**
-I design agentic setups: AI agents that handle the routine work (reviewing code, analysing changes, sorting out errors, drafting first versions), with checks around them and a human making the final call. On my last team this made a review of ~300 upstream changes ~4x faster and raised the team's output by ~20%. My goal is to build the same for your team, so a small group ships what used to take a much larger one.
+I design agentic setups: AI agents that handle the routine work (reviewing code, analysing changes, sorting out errors, drafting first versions and ship), with checks around them and a human making the final call. So a small group ships what used to take a much larger one.
 
 **You're growing a team**
 I hire, onboard, set the standards for code review and delivery, and talk directly to founders and clients, so engineering and the business move in the same direction.
