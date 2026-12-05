@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yevhenii Panteleimonchuk
 
-## Senior Software Engineer · TypeScript / Node.js / PostgreSQL / AWS
+## Senior Software Engineer · TypeScript / Node.js / PostgreSQL / AWS / React
 
 I build agentic systems that let engineering teams deliver code several times faster, and I keep a human in charge of every decision.
 
